@@ -1,16 +1,16 @@
 {
     "stock_name": "삼성전자",
     "ticker": "005930.KS",
-    "current_price": 185500.0,
-    "price_date": "2026-12-07",
-    "usd_krw": 1318.73,
+    "current_price": 182400.0,
+    "price_date": "2026-12-09",
+    "usd_krw": 1317.86,
     "fx_ticker": "KRW=X",
-    "vwap_1w": 192217.45,
-    "vwap_1m": 190761.04,
-    "vwap_2m": 204349.98,
-    "base_price": 195776.16,
+    "vwap_1w": 189068.24,
+    "vwap_1m": 189242.96,
+    "vwap_2m": 201942.06,
+    "base_price": 193417.75,
     "initial_base_price": 85385,
-    "increase_rate": 129.29,
+    "increase_rate": 126.52,
     "reward_tier": {
         "min_rate": 100,
         "payout_rate": 200,
@@ -48,32 +48,18 @@
             "name": "CL1 / CL2",
             "shares": 400,
             "payout_rate": 200,
-            "estimated_reward": 74200000,
-            "estimated_reward_usd": 56266.26
+            "estimated_reward": 72960000,
+            "estimated_reward_usd": 55362.48
         },
         {
             "name": "CL3 / CL4",
             "shares": 600,
             "payout_rate": 200,
-            "estimated_reward": 111300000,
-            "estimated_reward_usd": 84399.39
+            "estimated_reward": 109440000,
+            "estimated_reward_usd": 83043.72
         }
     ],
     "chart_data": [
-        [
-            "10/27",
-            220000,
-            222000,
-            222000,
-            225500
-        ],
-        [
-            "10/28",
-            228000,
-            231000,
-            242000,
-            243000
-        ],
         [
             "10/29",
             226000,
@@ -269,8 +255,22 @@
             193000,
             185500,
             193700
+        ],
+        [
+            "12/08",
+            180300,
+            180500,
+            187000,
+            187000
+        ],
+        [
+            "12/09",
+            181200,
+            182800,
+            182400,
+            184200
         ]
     ],
     "target_date": "2028-10-13",
-    "last_updated": "2026-12-09 06:02:58 (KST)"
+    "last_updated": "2026-12-10 08:48:54 (KST)"
 }
