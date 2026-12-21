@@ -3,7 +3,7 @@
     "ticker": "005930.KS",
     "current_price": 178100.0,
     "price_date": "2026-12-18",
-    "usd_krw": 1347.0,
+    "usd_krw": 1333.88,
     "fx_ticker": "KRW=X",
     "vwap_1w": 175577.89,
     "vwap_1m": 182796.04,
@@ -49,14 +49,14 @@
             "shares": 400,
             "payout_rate": 200,
             "estimated_reward": 71240000,
-            "estimated_reward_usd": 52887.9
+            "estimated_reward_usd": 53408.1
         },
         {
             "name": "CL3 / CL4",
             "shares": 600,
             "payout_rate": 200,
             "estimated_reward": 106860000,
-            "estimated_reward_usd": 79331.85
+            "estimated_reward_usd": 80112.15
         }
     ],
     "chart_data": [
@@ -272,5 +272,5 @@
         ]
     ],
     "target_date": "2028-10-13",
-    "last_updated": "2026-12-20 23:59:21 (KST)"
+    "last_updated": "2026-12-22 03:29:01 (KST)"
 }
