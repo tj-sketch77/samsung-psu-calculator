@@ -1,16 +1,16 @@
 {
     "stock_name": "삼성전자",
     "ticker": "005930.KS",
-    "current_price": 178700.0,
-    "price_date": "2026-12-28",
-    "usd_krw": 1331.78,
+    "current_price": 181100.0,
+    "price_date": "2026-12-29",
+    "usd_krw": 1335.7,
     "fx_ticker": "KRW=X",
-    "vwap_1w": 181567.09,
-    "vwap_1m": 183849.69,
-    "vwap_2m": 189548.31,
-    "base_price": 184988.37,
+    "vwap_1w": 180429.27,
+    "vwap_1m": 183171.82,
+    "vwap_2m": 188576.48,
+    "base_price": 184059.19,
     "initial_base_price": 85385,
-    "increase_rate": 116.65,
+    "increase_rate": 115.56,
     "reward_tier": {
         "min_rate": 100,
         "payout_rate": 200,
@@ -48,25 +48,18 @@
             "name": "CL1 / CL2",
             "shares": 400,
             "payout_rate": 200,
-            "estimated_reward": 71480000,
-            "estimated_reward_usd": 53672.53
+            "estimated_reward": 72440000,
+            "estimated_reward_usd": 54233.74
         },
         {
             "name": "CL3 / CL4",
             "shares": 600,
             "payout_rate": 200,
-            "estimated_reward": 107220000,
-            "estimated_reward_usd": 80508.79
+            "estimated_reward": 108660000,
+            "estimated_reward_usd": 81350.61
         }
     ],
     "chart_data": [
-        [
-            "11/16",
-            195000,
-            206500,
-            196800,
-            208000
-        ],
         [
             "11/17",
             190100,
@@ -269,8 +262,15 @@
             180800,
             178700,
             182600
+        ],
+        [
+            "12/29",
+            178300,
+            179000,
+            181100,
+            181800
         ]
     ],
     "target_date": "2028-10-13",
-    "last_updated": "2026-12-30 01:53:59 (KST)"
+    "last_updated": "2026-12-31 04:47:29 (KST)"
 }
